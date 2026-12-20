@@ -9,8 +9,6 @@ Yakuza 0 VR (Y0VR)
 
 </div>
 
-> **Alpha.** Built on the Yakuza: Like a Dragon VR mod's systems and the GOTGVR framework. Send your log with every report.
-
 ---
 
 ## 📦 Install
@@ -72,41 +70,10 @@ The game always runs **windowed** — Y0VR ignores its fullscreen switch and set
 | `F11` | – | Swap eyes |
 | `Delete` | – | Screenshot (left eye) |
 
-Change any key on the VR panel's **Hotkeys** tab. Settings live in `y0vr_config.txt` (delete it for the defaults).
-
----
-
-## ⚠️ Before playing
-
-- **Motion smoothing off** (Oculus ASW, SteamVR Motion Smoothing, Virtual Desktop SSW).
-- **No other camera mods** at the same time (head-tracking, freecam, IGCS).
-- **No FOV cropping** in your VR software (Oculus Debug Tool FOV, OpenXR Toolkit FOV).
 
 ## ❓ Problems?
 
-- **No picture in the headset:** start your VR software first and make it the active OpenXR runtime.
-- **Flat screen only, log says the camera was not found:** play into gameplay (not the title menu) for half a minute;
-  still nothing — send `Y0VR\y0vr.log`.
-- **Black, cropped or doubled picture:** VR panel → Advanced → OpenXR layers off.
-- **Game pauses when the headset takes focus:** VR panel → Advanced → Window → Keep running without focus.
-- **Pad does not open the panel:** turn Steam Input off for the game, or press `Insert`.
-- **Too slow:** each eye is a full game frame — lower VR panel → View → VR resolution, or the game's shadow quality.
-- **A glow or lens flare floating in front of you:** VR panel → Screen → Sun glow → Off.
-- **Black edge flashes when turning:** raise **Screen → Edge fill margin** (0.15), or Advanced → Frames queued ahead: 1.
-- **Pause menu / title in 3D:** press `Home` while it is up.
-- **Wrong HUD place or size:** VR panel → HUD; the game's own HUD size is `game_ui_scale` in `y0vr_config.txt` (next start).
-- **Picture smaller than the headset's resolution:** the desktop limits it — set a larger desktop resolution with
-  NVIDIA DSR / AMD VSR (e.g. 5120x2880) and start again.
-- **Reports:** VR panel → View → **Make a report folder**, zip it and send it. Press **Mark an issue** the moment
   something goes wrong. Search `Y0VR\y0vr.log` for `SETUP` first.
-
----
-
-## 🛠️ For modders
-
-`NOTES.md` is the exe report: sections, imports, the camera site and its registers, the camera object, the pause switch,
-patterns, `graphics.ini` keys and the design of each part. Source and build: `source` (see `source/BUILD.md`).
-`source/tools/verify_signatures.py` checks the hints, patterns and keys against any build of the game.
 
 ## 🙏 Credits
 
