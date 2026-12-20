@@ -52,8 +52,6 @@ The game always runs **windowed** — Y0VR ignores its fullscreen switch and set
 - **Any build, any store** — nothing depends on fixed addresses: the camera is found by what it holds.
 - **In-headset VR panel** in the game's own gold-and-lacquer style; every setting, gamepad / keyboard / mouse.
 
-<p align="center"><img src="docs/vr_panel_view.png" width="49%"> <img src="docs/vr_panel_hotkeys.png" width="49%"></p>
-
 ---
 
 ## 🎮 Controls
