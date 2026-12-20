@@ -3,8 +3,12 @@
 <img width="1344" height="765" alt="0" src="https://github.com/user-attachments/assets/96f4c170-4f98-4648-8083-354f759ed7b8" />
 
 
-Yakuza 0 VR (Y0VR)
+🎯Yakuza 0 VR🎯
+
+
 ⚠️⚠️⚠️ this mod is for the original Yakuza 0 on GOG not the Directors Cut ⚠️⚠️⚠️ 
+
+
 ![version](https://img.shields.io/badge/version-1.0.6--alpha-b8141e) ![xr](https://img.shields.io/badge/OpenXR-any%20headset-b0802c)
 
 </div>
