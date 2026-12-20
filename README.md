@@ -1,8 +1,9 @@
 <div align="center">
 
-# 龍が如く0 — Yakuza 0 VR (Y0VR)
+<img width="1344" height="765" alt="0" src="https://github.com/user-attachments/assets/96f4c170-4f98-4648-8083-354f759ed7b8" />
 
-**Kamurocho and Sotenbori, 1988 — in your headset.**
+
+Yakuza 0 VR (Y0VR)
 
 ![version](https://img.shields.io/badge/version-1.0.6--alpha-b8141e) ![xr](https://img.shields.io/badge/OpenXR-any%20headset-b0802c)
 
