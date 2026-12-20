@@ -4,7 +4,7 @@
 
 
 Yakuza 0 VR (Y0VR)
-
+⚠️⚠️⚠️ this mod is for the original Yakuza 0 on GOG not the Directors Cut ⚠️⚠️⚠️ 
 ![version](https://img.shields.io/badge/version-1.0.6--alpha-b8141e) ![xr](https://img.shields.io/badge/OpenXR-any%20headset-b0802c)
 
 </div>
